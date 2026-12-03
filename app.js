@@ -1,0 +1,19 @@
+const $ = s => document.querySelector(s);
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+$('.print-button')?.addEventListener('click',()=>window.print());
+const topButton=$('.to-top');
+function showTop(){if(!topButton)return;const visible=scrollY>650;topButton.classList.toggle('visible',visible);topButton.tabIndex=visible?0:-1;topButton.setAttribute('aria-hidden',String(!visible));}
+window.addEventListener('scroll',showTop,{passive:true});showTop();
+topButton?.addEventListener('click',()=>window.scrollTo({top:0,behavior:reduce.matches?'instant':'smooth'}));
+const panels=[...document.querySelectorAll('.lab-panel')];
+if(panels.length){const links=[...document.querySelectorAll('.lab-nav>a')];const mark=()=>{let chosen=panels[0];for(const p of panels){const inset=(parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0)+(parseFloat(getComputedStyle(p).scrollMarginTop)||0)+3;// Read the chapter entering the upper reading area; tolerate layout settling after cross-page anchors.
+if(p.getBoundingClientRect().top<=Math.max(inset+24,innerHeight*.4))chosen=p;}links.forEach(a=>{const active=a.hash===`#${chosen.id}`;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});};window.addEventListener('scroll',mark,{passive:true});window.addEventListener('resize',mark);window.addEventListener('load',mark);document.fonts?.ready.then(mark);mark();}
+const hero=$('#hero-field');
+if(hero){const ctx=hero.getContext('2d'), section=hero.parentElement,button=$('#motion-toggle');let w=0,h=0,visible=true,paused=reduce.matches,raf=0,last=0,t=0;const pointer={x:.8,y:.45};const points=Array.from({length:46},(_,i)=>({x:.45+((i*47)%103)/180,y:((i*71)%101)/101,r:.7+(i%3)*.35,phase:i*2.34}));
+ function size(){const b=section.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);w=b.width;h=b.height;hero.width=w*dpr;hero.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);draw();}
+ function draw(){ctx.clearRect(0,0,w,h);const ps=points.map(p=>({x:(p.x+Math.sin(t*.3+p.phase)*.015)*w,y:(p.y+Math.cos(t*.23+p.phase)*.012)*h,r:p.r}));for(let i=0;i<ps.length;i++){const p=ps[i],d=Math.hypot(p.x-pointer.x*w,p.y-pointer.y*h);ctx.beginPath();ctx.fillStyle=d<130?'#f5ec91bb':'#aadac069';ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();if(d<190){for(let j=i+1;j<ps.length;j++){const q=ps[j],dist=Math.hypot(p.x-q.x,p.y-q.y);if(dist<115){ctx.strokeStyle=`rgba(173,217,183,${.16*(1-dist/115)})`;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();}}}}}
+ function frame(now){raf=0;if(paused||!visible||document.hidden)return;if(now-last>32){t+=.035;draw();last=now;}raf=requestAnimationFrame(frame);}
+ function sync(){section.classList.toggle('motion-paused',paused);cancelAnimationFrame(raf);raf=0;button.setAttribute('aria-pressed',String(paused));button.innerHTML=paused?'Animation : en pause <span aria-hidden="true">▷</span>':'Animation : active <span aria-hidden="true">Ⅱ</span>';if(!paused&&visible&&!document.hidden)raf=requestAnimationFrame(frame);}
+ button.addEventListener('click',()=>{paused=!paused;sync();});reduce.addEventListener('change',()=>{paused=reduce.matches;sync();});section.addEventListener('pointermove',e=>{const r=section.getBoundingClientRect();pointer.x=(e.clientX-r.left)/r.width;pointer.y=(e.clientY-r.top)/r.height;if(paused)draw();});new ResizeObserver(size).observe(section);new IntersectionObserver(es=>{visible=es[0].isIntersecting;sync();}).observe(section);document.addEventListener('visibilitychange',sync);size();sync();}
+
+if(!reduce.matches){const reveal=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('settle-in');reveal.unobserve(e.target);}},{threshold:.12});document.querySelectorAll('.intro-grid,.section-heading,.cabinet-heading,.about-copy,.panel-heading').forEach(el=>reveal.observe(el));}

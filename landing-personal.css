@@ -1,0 +1,509 @@
+:root:has(.personal-landing) {
+  --portfolio-header-height: 71px;
+}
+.personal-landing {
+  --paper: #f6f2e8;
+  --personal-ink: #173d3e;
+  --personal-muted: #4b5e56;
+  --personal-accent: #79421f;
+  --personal-line: #d7cdba;
+  background: var(--paper);
+  color: var(--personal-ink);
+}
+.personal-landing .personal-content {
+  max-width: 1440px;
+}
+.personal-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(260px, .8fr);
+  align-items: end;
+  gap: clamp(30px, 7vw, 110px);
+  padding-block: clamp(56px, 10vw, 142px) clamp(44px, 7vw, 90px);
+}
+.personal-intro h1 {
+  max-width: 11ch;
+  font-size: clamp(3rem, 8vw, 8rem);
+  font-weight: 500;
+  letter-spacing: -.075em;
+  line-height: .96;
+}
+.personal-intro p {
+  max-width: 56ch;
+  margin-top: 24px;
+  color: var(--personal-muted);
+  font-size: clamp(1rem, 1.4vw, 1.1875rem);
+  line-height: 1.65;
+}
+.personal-index {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(12px, 2vw, 28px);
+}
+.personal-index a {
+  display: flex;
+  align-items: center;
+  min-height: 50px;
+  padding-block: 8px;
+  border-top: 1px solid var(--personal-line);
+  color: var(--personal-ink);
+  font-size: .9375rem;
+  font-weight: 550;
+  text-decoration: none;
+}
+.personal-index a:hover,
+.gallery-instagram:hover {
+  color: var(--personal-accent);
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.personal-section {
+  min-width: 0;
+  padding-block: clamp(40px, 6vw, 86px);
+  border-top: 1px solid var(--personal-line);
+}
+.personal-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, .75fr);
+  align-items: baseline;
+  gap: 12px clamp(24px, 5vw, 85px);
+  margin-bottom: clamp(24px, 4vw, 44px);
+}
+.personal-heading h2 {
+  font-size: clamp(2.2rem, 5vw, 5rem);
+  line-height: 1.04;
+  letter-spacing: -.065em;
+  font-weight: 500;
+}
+.personal-heading p,
+.personal-recipes p {
+  max-width: 53ch;
+  color: var(--personal-muted);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+.personal-app-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px 28px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.personal-app {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  min-width: 0;
+  padding-block: 16px 5px;
+  border-top: 1px solid var(--personal-line);
+}
+.personal-app img {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 9px;
+}
+.personal-app h3,
+.personal-recipes h3 {
+  font-size: 1.125rem;
+  letter-spacing: -.026em;
+  margin: 0 0 5px;
+  color: var(--personal-ink);
+}
+.personal-app p {
+  margin: 0;
+  color: var(--personal-muted);
+  font-size: .9375rem;
+  line-height: 1.5;
+}
+.personal-landing .reading-totals {
+  margin: 0 0 20px;
+}
+.personal-landing .book-toolbar input,
+.personal-landing .book-toolbar select {
+  font-size: .9375rem;
+}
+.personal-landing .book-card {
+  min-height: 0;
+  padding: 18px;
+  border: 1px solid var(--personal-line);
+  border-radius: 2px;
+  background: #f9f6ec;
+  transition: none;
+}
+.personal-landing .book-card:hover {
+  transform: none;
+  background: #f9f6ec;
+}
+.personal-landing .book-card small,
+.personal-landing .book-reading-status {
+  font-size: .75rem;
+}
+.personal-landing .book-card h3 {
+  font-size: clamp(1.13rem, 2vw, 1.5rem);
+  margin-top: 8px;
+}
+.personal-landing .book-card p {
+  font-size: .875rem;
+  padding-top: 8px;
+}
+.personal-more {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 12px;
+  padding-inline: 0;
+  border: 0;
+  color: var(--personal-accent);
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  font-size: .9375rem;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.personal-more[hidden],
+.gallery-more[hidden],
+.gallery-album[hidden] {
+  display: none;
+}
+.personal-recipes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+.personal-recipes article {
+  padding: 19px 21px;
+  border-left: 2px solid #aa7348;
+  background: #eee5d4;
+}
+.chapter-details {
+  border-block-start: 1px solid var(--personal-line);
+  margin-top: 18px;
+}
+.chapter-details > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 48px;
+  padding-block: 9px;
+  color: var(--personal-accent);
+  font-size: .9375rem;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+.chapter-details > summary::-webkit-details-marker {
+  display: none;
+}
+.chapter-details > summary::after {
+  content: '+';
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1;
+}
+.chapter-details[open] > summary::after {
+  content: '−';
+}
+.chapter-details > summary:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.chapter-content {
+  padding-block: 16px;
+}
+.personal-landing .embedded-notebook {
+  min-width: 0;
+}
+.personal-landing .embedded-notebook .wrap {
+  max-width: none;
+  padding-inline: 0;
+}
+.personal-landing .embedded-notebook :is(.weather-heading, .section-head) h2 {
+  font-size: clamp(1.65rem, 4vw, 2.8rem);
+}
+.personal-landing .embedded-notebook :is(.weather-section, .jam-section) {
+  padding-block: clamp(26px, 5vw, 50px);
+}
+.personal-landing .embedded-notebook :is(.weather-experiment, .research-section) {
+  padding-inline: clamp(12px, 3vw, 34px);
+}
+.personal-landing .embedded-notebook .light-image-copy {
+  inset-inline: clamp(14px, 3vw, 40px);
+}
+.personal-landing .embedded-notebook .light-image-copy h2 {
+  max-width: 100%;
+  font-size: clamp(1.8rem, 5vw, 4rem);
+  overflow-wrap: anywhere;
+}
+.personal-landing .embedded-notebook .weather-experiment {
+  margin-top: 0;
+}
+.gallery-instagram {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 5px;
+  color: var(--personal-accent);
+  font-size: .9375rem;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.gallery-album + .gallery-album {
+  margin-top: clamp(34px, 6vw, 72px);
+}
+.gallery-album h3 {
+  margin-bottom: 15px;
+  font-size: clamp(1.45rem, 3vw, 2.3rem);
+  font-weight: 500;
+  letter-spacing: -.045em;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(6px, 1vw, 14px);
+}
+.gallery-grid--feature {
+  grid-auto-rows: 1fr;
+}
+.gallery-grid--feature .gallery-tile:first-child {
+  grid-area: span 2 / span 2;
+  aspect-ratio: auto;
+}
+.gallery-grid--heritage {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.gallery-fallback {
+  display: block;
+  width: 100%;
+  height: auto;
+  grid-column: span 2;
+}
+.gallery-tile {
+  position: relative;
+  min-width: 0;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+  border-radius: 3px;
+  background: #dfd6c6;
+  cursor: zoom-in;
+}
+.gallery-tile img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.gallery-tile[aria-label="Danse à l’éventail"] img {
+  object-position: center 26%;
+}
+.gallery-tile[aria-label="Fontaine face aux montagnes"] img {
+  object-position: center 65%;
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .gallery-tile img {
+    transition: transform .24s ease;
+  }
+  .gallery-tile:hover img {
+    transform: scale(1.04);
+  }
+}
+.gallery-tile:focus-visible,
+.personal-index a:focus-visible,
+.personal-more:focus-visible {
+  outline: 2px solid var(--personal-accent);
+  outline-offset: 3px;
+}
+.gallery-more {
+  margin-top: 13px;
+}
+.gallery-more > .gallery-grid {
+  padding-top: 7px;
+}
+#photo-dialog {
+  box-sizing: border-box;
+  width: min(94vw, 1420px);
+  max-width: none;
+  max-height: 94dvh;
+  padding: clamp(9px, 2vw, 18px);
+  background: #0e292c;
+  color: #fff;
+  border: 1px solid #6b8a85;
+}
+#photo-dialog::backdrop {
+  background: #07191cec;
+}
+.personal-landing:has(#photo-dialog[open]) {
+  overflow: hidden;
+}
+.viewer-bar,
+.viewer-bottom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.viewer-bar {
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+.viewer-bottom {
+  justify-content: space-between;
+  margin-top: 8px;
+}
+.viewer-bottom > div {
+  display: flex;
+  flex: none;
+  gap: 6px;
+}
+.viewer-bar button,
+.viewer-bottom button {
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: 10px;
+  border: 1px solid #6b8a85;
+  color: #fff;
+  background: transparent;
+  font: inherit;
+  font-size: .875rem;
+  cursor: pointer;
+}
+.viewer-bottom p {
+  margin: 0;
+  font-size: .875rem;
+}
+#viewer-image {
+  display: block;
+  width: 100%;
+  height: min(73dvh, 850px);
+  object-fit: contain;
+  touch-action: pan-y;
+}
+@media (max-width: 1100px) {
+  .personal-app-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .personal-landing .embedded-notebook :is(.formulation,.air-lab,.observation-grid,.section-head,.weather-heading,.notebook-layout) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .personal-intro,
+  .personal-heading {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .personal-app-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 620px) {
+  :root:has(.personal-landing) {
+    --portfolio-header-height: 94px;
+  }
+  .personal-index a {
+    min-height: 44px;
+  }
+  .personal-app-grid {
+    gap: 13px 15px;
+  }
+  .personal-app {
+    display: block;
+  }
+  .personal-app img {
+    margin-bottom: 10px;
+  }
+  .personal-recipes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .gallery-grid,
+  .gallery-grid--heritage {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .gallery-grid--feature {
+    grid-auto-rows: auto;
+  }
+  .gallery-grid--feature .gallery-tile:first-child {
+    grid-area: auto / span 2;
+    aspect-ratio: 3 / 2;
+  }
+  #viewer-image {
+    height: min(67dvh, 600px);
+  }
+}
+@media print {
+  #photo-dialog {
+    display: none;
+  }
+}
+
+.rum-contents {
+  max-width: 840px;
+  padding-top: 18px;
+  border-top: 1px solid var(--personal-line);
+}
+.rum-contents h3 {
+  font-size: clamp(1.25rem, 3vw, 1.6rem);
+  font-weight: 600;
+}
+.rum-contents > p,
+.instagram-posts > p {
+  margin-top: 5px;
+  color: #53645b;
+  font-size: .9375rem;
+  line-height: 1.6;
+}
+.rum-contents ol {
+  margin: 20px 0 0;
+  padding-left: 1.45em;
+}
+.rum-contents li {
+  padding: 9px 0 9px 6px;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.rum-contents li + li {
+  border-top: 1px solid var(--personal-line);
+}
+.rum-contents li::marker {
+  color: var(--personal-accent);
+  font-weight: 600;
+}
+.instagram-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  align-items: start;
+  gap: 18px;
+  margin-top: 16px;
+}
+.instagram-grid figure {
+  min-width: 0;
+  margin: 0;
+}
+.instagram-grid .instagram-media {
+  display: block;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+}
+.instagram-grid blockquote {
+  padding: 12px;
+  border: 1px solid var(--personal-line);
+  font-size: .875rem;
+  color: #53645b;
+}
+.instagram-grid figcaption a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--personal-accent);
+  font-size: .9375rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}

@@ -1,0 +1,4440 @@
+[
+  {
+    "title": "Œuvre complète",
+    "author": "Jules Verne",
+    "genre": "Classiques",
+    "kind": "Auteur / corpus",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Ravage",
+    "author": "René Barjavel",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Écume des jours",
+    "author": "Boris Vian",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Club des Cinq",
+    "author": "Enid Blyton",
+    "genre": "Jeunesse",
+    "kind": "Série / corpus",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Les Dômes de feu",
+    "author": "David Eddings",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Bible complète",
+    "author": "Bible",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus",
+    "status": "Lu"
+  },
+  {
+    "title": "Tintin",
+    "author": "Hergé",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Sapiens face à Sapiens",
+    "author": "Pascal Picq",
+    "genre": "Sciences",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Manuel de Culture générale",
+    "author": "Jean-François Braunstein, Bernard Phan",
+    "genre": "Essais & société",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Morale : Traité de la nature humaine, livre III",
+    "author": "David Hume",
+    "genre": "Philosophie",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Manuel du garçon boucher",
+    "author": "Arthur Le Caisne",
+    "genre": "Cuisine & pratique",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Rougon-Macquart",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Le Diable l’emporte",
+    "author": "René Barjavel",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'œil du cyclone",
+    "author": "Élie Barbati",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Petite Maison dans la prairie",
+    "author": "Laura Ingalls Wilder",
+    "genre": "Jeunesse",
+    "kind": "Série / corpus",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Les Yeux d’émeraude",
+    "author": "David & Leigh Eddings",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Bibles d’étude / avec notes",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Astérix",
+    "author": "René Goscinny & Albert Uderzo",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Une histoire de tout, ou presque...",
+    "author": "Bill Bryson",
+    "genre": "Sciences",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Vos placements, le guide pratique",
+    "author": "Vincent Bussière, Éric Giraud & rédaction Propos-Utiles",
+    "genre": "Essais & société",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Dissertation sur les passions — suivie de Des passions (Traité de la nature humaine, livre II)",
+    "author": "David Hume",
+    "genre": "Philosophie",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Saveurs vegan : plus de 100 recettes naturelles, saines et gourmandes !",
+    "author": "Ellen Frémont",
+    "genre": "Cuisine & pratique",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Fortune des Rougon",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Nuit des temps",
+    "author": "René Barjavel",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La lune de cendres",
+    "author": "Élie Barbati",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Quatre Filles du docteur March",
+    "author": "Louisa May Alcott",
+    "genre": "Jeunesse",
+    "kind": "Série / corpus",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Les Chroniques de Krondor",
+    "author": "Raymond E. Feist",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Commentaires bibliques livre par livre",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Lucky Luke",
+    "author": "Morris & René Goscinny",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "La Fabrique des sciences modernes",
+    "author": "Simon Schaffer",
+    "genre": "Sciences",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Psychologie de la manipulation et de la soumission",
+    "author": "Nicolas Guéguen",
+    "genre": "Essais & société",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Curée",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Chemins de Katmandou",
+    "author": "René Barjavel",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'alchimiste",
+    "author": "Paulo Coelho",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Œuvres jeunesse lues massivement",
+    "author": "Comtesse de Ségur",
+    "genre": "Jeunesse",
+    "kind": "Série / corpus",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "La Trilogie de l’Empire",
+    "author": "Raymond E. Feist & Janny Wurts",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Concordances / dictionnaires bibliques",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Spirou et Fantasio",
+    "author": "Rob-Vel, Franquin, Tome & Janry…",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "MAJOR MOUVEMENT : Mes 10 clés pour un corps en bonne santé",
+    "author": "Major Mouvement (Grégoire Gibault)",
+    "genre": "Sciences",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Ventre de Paris",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Faim du tigre",
+    "author": "René Barjavel",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Petit Lord Fauntleroy",
+    "author": "Frances Hodgson Burnett",
+    "genre": "Jeunesse",
+    "kind": "Série / corpus",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "L’Assassin royal",
+    "author": "Robin Hobb",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Atlas / histoire biblique",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Gaston Lagaffe",
+    "author": "André Franquin",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "La météo de A à Z",
+    "author": "Éric Diot",
+    "genre": "Sciences",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Conquête de Plassans",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Charrette bleue",
+    "author": "René Barjavel",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Cent ans de solitude",
+    "author": "Gabriel García Márquez",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Petit Nicolas",
+    "author": "René Goscinny & Jean-Jacques Sempé",
+    "genre": "Jeunesse",
+    "kind": "Série / corpus",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Les Aventuriers de la mer",
+    "author": "Robin Hobb",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Ouvrages sur l’Ancien Testament",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Les Schtroumpfs",
+    "author": "Peyo",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Géographie des risques naturels en France : de l'aléa à la gestion",
+    "author": "Yvette Veyret",
+    "genre": "Sciences",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Faute de l’abbé Mouret",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Surf en eaux troubles",
+    "author": "Bertrand Solet",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les fourmis",
+    "author": "Bernard Werber",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Chroniques de Narnia",
+    "author": "C. S. Lewis",
+    "genre": "Jeunesse",
+    "kind": "Série / corpus",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "La Roue du Temps",
+    "author": "Robert Jordan",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Ouvrages sur le Nouveau Testament",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Boule et Bill",
+    "author": "Jean Roba",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Guide de la météorologie",
+    "author": "Gunter D. Roth & Alain Gillot-Pétré",
+    "genre": "Sciences",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Son Excellence Eugène Rougon",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Aïna et le pirate de la comète",
+    "author": "Christian Grenier",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Voyage au bout de la nuit",
+    "author": "Louis-Ferdinand Céline",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Livre de la jungle",
+    "author": "Rudyard Kipling",
+    "genre": "Jeunesse",
+    "kind": "Série / corpus",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "L’Épée de vérité",
+    "author": "Terry Goodkind",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Ouvrages sur l’Apocalypse / prophétie",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Léonard",
+    "author": "Turk & De Groot",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Photo-guide de la météorologie",
+    "author": "David M. Ludlum & René Chaboud",
+    "genre": "Sciences",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Assommoir",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Fondation",
+    "author": "Isaac Asimov",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Si c'est un homme",
+    "author": "Primo Levi",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Alice détective",
+    "author": "Caroline Quine",
+    "genre": "Jeunesse",
+    "kind": "Série / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Shannara",
+    "author": "Terry Brooks",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Apologétique / christianisme",
+    "author": "C. S. Lewis",
+    "genre": "Histoire & spiritualités",
+    "kind": "Auteur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Les Tuniques bleues",
+    "author": "Raoul Cauvin, Lambil…",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Une page d’amour",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Fondation et Empire",
+    "author": "Isaac Asimov",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Mémoires d'Hadrien",
+    "author": "Marguerite Yourcenar",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Trois Jeunes Détectives",
+    "author": "Robert Arthur / divers",
+    "genre": "Jeunesse",
+    "kind": "Série / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Le Cycle d’Elric",
+    "author": "Michael Moorcock",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Œuvres chrétiennes",
+    "author": "John Stott",
+    "genre": "Histoire & spiritualités",
+    "kind": "Auteur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Sylvain et Sylvette",
+    "author": "Maurice Cuvillier et successeurs",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Nana",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Seconde Fondation",
+    "author": "Isaac Asimov",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Léon l'Africain",
+    "author": "Amin Maalouf",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Heidi",
+    "author": "Johanna Spyri",
+    "genre": "Jeunesse",
+    "kind": "Série / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Drenai",
+    "author": "David Gemmell",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Œuvres chrétiennes",
+    "author": "Alfred Kuen",
+    "genre": "Histoire & spiritualités",
+    "kind": "Auteur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Cubitus",
+    "author": "Dupa",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Pot-Bouille",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Fondation foudroyée",
+    "author": "Isaac Asimov",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les piliers de la terre",
+    "author": "Ken Follett",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Chair de poule",
+    "author": "R. L. Stine",
+    "genre": "Jeunesse",
+    "kind": "Série / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Le Lion de Macédoine",
+    "author": "David Gemmell",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Œuvres chrétiennes",
+    "author": "Henri Blocher",
+    "genre": "Histoire & spiritualités",
+    "kind": "Auteur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Le Marsupilami",
+    "author": "Franquin / Batem…",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Au Bonheur des Dames",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Terre et Fondation",
+    "author": "Isaac Asimov",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Nom de la rose",
+    "author": "Umberto Eco",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "J’aime lire",
+    "author": "Bayard",
+    "genre": "Jeunesse",
+    "kind": "Série / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Ténébreuse",
+    "author": "Marion Zimmer Bradley",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Ouvrages doctrinaux / évangélisation",
+    "author": "Billy Graham",
+    "genre": "Histoire & spiritualités",
+    "kind": "Auteur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Alix",
+    "author": "Jacques Martin",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "La Joie de vivre",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Robots de l’aube",
+    "author": "Isaac Asimov",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le problème à trois corps",
+    "author": "Ci xin Liu",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Bibliothèque Rose",
+    "author": "Divers",
+    "genre": "Jeunesse",
+    "kind": "Collection / format",
+    "status": "Lu / fréquenté"
+  },
+  {
+    "title": "Le Cycle d’Avalon",
+    "author": "Marion Zimmer Bradley",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Livres sur création / évolution",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Lefranc",
+    "author": "Jacques Martin",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Germinal",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Robots et Empire",
+    "author": "Isaac Asimov",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Dix petits nègres",
+    "author": "Agatha Christie",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Bibliothèque Verte",
+    "author": "Divers",
+    "genre": "Jeunesse",
+    "kind": "Collection / format",
+    "status": "Lu / fréquenté"
+  },
+  {
+    "title": "Les Chroniques des Crépusculaires",
+    "author": "Mathieu Gaborit",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Livres sur religions comparées / sectes",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Blake et Mortimer",
+    "author": "Edgar P. Jacobs",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "L’Œuvre",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Robots",
+    "author": "Isaac Asimov",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les thanatonautes",
+    "author": "Bernard Werber",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Folio Junior",
+    "author": "Divers",
+    "genre": "Jeunesse",
+    "kind": "Collection / format",
+    "status": "Lu / fréquenté"
+  },
+  {
+    "title": "Le Seigneur des Anneaux",
+    "author": "J. R. R. Tolkien",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Livres sur apologétique scientifique",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "XIII",
+    "author": "Jean Van Hamme & William Vance",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "La Terre",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Un défilé de robots",
+    "author": "Isaac Asimov",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Pocket Junior",
+    "author": "Divers",
+    "genre": "Jeunesse",
+    "kind": "Collection / format",
+    "status": "Lu / fréquenté"
+  },
+  {
+    "title": "Le Silmarillion",
+    "author": "J. R. R. Tolkien",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Œuvres / témoignages",
+    "author": "Corrie ten Boom",
+    "genre": "Histoire & spiritualités",
+    "kind": "Auteur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Valérian et Laureline",
+    "author": "Pierre Christin & Jean-Claude Mézières",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Le Rêve",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Maître du Haut Château",
+    "author": "Philip K. Dick",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Petit traité de manipulation à l'usage des honnêtes gens",
+    "author": "Robert-Vincent Joule",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Livre de Poche Jeunesse",
+    "author": "Divers",
+    "genre": "Jeunesse",
+    "kind": "Collection / format",
+    "status": "Lu / fréquenté"
+  },
+  {
+    "title": "Le Trône de fer",
+    "author": "George R. R. Martin",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Œuvres chrétiennes",
+    "author": "Watchman Nee",
+    "genre": "Histoire & spiritualités",
+    "kind": "Auteur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Yoko Tsuno",
+    "author": "Roger Leloup",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "La Bête humaine",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le mythe de Sisyphe",
+    "author": "Albert Camus",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Castor Poche",
+    "author": "Divers",
+    "genre": "Jeunesse",
+    "kind": "Collection / format",
+    "status": "Lu / fréquenté"
+  },
+  {
+    "title": "Les Annales du Disque-monde",
+    "author": "Terry Pratchett",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Œuvres chrétiennes",
+    "author": "Andrew Murray",
+    "genre": "Histoire & spiritualités",
+    "kind": "Auteur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Thorgal",
+    "author": "Jean Van Hamme & Grzegorz Rosiński",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "L’Argent",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Messie de Dune",
+    "author": "Frank Herbert",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Candide",
+    "author": "Voltaire",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Nathan Poche",
+    "author": "Divers",
+    "genre": "Jeunesse",
+    "kind": "Collection / format",
+    "status": "Lu / fréquenté"
+  },
+  {
+    "title": "Eragon / L’Héritage",
+    "author": "Christopher Paolini",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Livres de méditations quotidiennes",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "La Quête de l’oiseau du temps",
+    "author": "Le Tendre & Loisel",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "La Débâcle",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Enfants de Dune",
+    "author": "Frank Herbert",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Orgueil et préjugés",
+    "author": "Jane Austen",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Livre dont vous êtes le héros",
+    "author": "Divers",
+    "genre": "Jeunesse",
+    "kind": "Collection / format",
+    "status": "Lu / fréquenté"
+  },
+  {
+    "title": "Les Seigneurs des runes",
+    "author": "David Farland",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Livres sur prière / foi / volonté de Dieu",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Aldébaran / Les Mondes d’Aldébaran",
+    "author": "Leo",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Le Docteur Pascal",
+    "author": "Émile Zola",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Planète des singes",
+    "author": "Pierre Boulle",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les quatre accords toltèques",
+    "author": "Miguel Ruiz",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Contes et légendes Nathan",
+    "author": "Divers",
+    "genre": "Jeunesse",
+    "kind": "Collection / format",
+    "status": "Lu / fréquenté"
+  },
+  {
+    "title": "Les Chevaliers d’Émeraude",
+    "author": "Anne Robillard",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Biographies de missionnaires",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Aquablue",
+    "author": "Cailleteau & Vatine puis successeurs",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Bug-Jargal",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Jeux de l’esprit",
+    "author": "Pierre Boulle",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La zone du dehors",
+    "author": "Alain Damasio",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Histoires fantastiques / anthologies jeunesse",
+    "author": "Divers",
+    "genre": "Jeunesse",
+    "kind": "Collection / format",
+    "status": "Lu / fréquenté"
+  },
+  {
+    "title": "Les Héritiers d’Enkidiev",
+    "author": "Anne Robillard",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Témoignages de conversion",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Lanfeust de Troy",
+    "author": "Christophe Arleston & Didier Tarquin",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Notre-Dame de Paris",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Stratégie Ender",
+    "author": "Orson Scott Card",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Vendredi ou les limbes du Pacifique",
+    "author": "Michel Tournier",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Ailes d’Alexanne",
+    "author": "Anne Robillard",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Témoignages de guérison / miracles",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Trolls de Troy",
+    "author": "Arleston & Jean-Louis Mourier",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Claude Gueux",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Voix des morts",
+    "author": "Orson Scott Card",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Mon bel oranger",
+    "author": "José Mauro de Vasconcelos",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Chevaliers d’Antarès",
+    "author": "Anne Robillard",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Livres sur Église persécutée",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Johan et Pirlouit",
+    "author": "Peyo",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Quelques albums"
+  },
+  {
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Xénocide",
+    "author": "Orson Scott Card",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Pensées pour moi-même",
+    "author": "Marc Aurèle",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Chroniques du Monde émergé",
+    "author": "Licia Troisi",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Œuvres / brochures",
+    "author": "Frère André / Portes Ouvertes",
+    "genre": "Histoire & spiritualités",
+    "kind": "Auteur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Blueberry",
+    "author": "Jean-Michel Charlier & Jean Giraud",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Quelques albums"
+  },
+  {
+    "title": "Les Travailleurs de la mer",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Enfants de l’esprit",
+    "author": "Orson Scott Card",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Éloge de la fuite",
+    "author": "Henri Laborit",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Guerres du Monde émergé",
+    "author": "Licia Troisi",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Romans jeunesse chrétiens",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Michel Vaillant",
+    "author": "Jean Graton",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Quelques albums"
+  },
+  {
+    "title": "L’Homme qui rit",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Septième Fils",
+    "author": "Orson Scott Card",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Thermodynamique de l'évolution",
+    "author": "François Roddier",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Légendes du Monde émergé",
+    "author": "Licia Troisi",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Fonds / publications",
+    "author": "Maison de la Bible",
+    "genre": "Histoire & spiritualités",
+    "kind": "Éditeur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "De cape et de crocs",
+    "author": "Alain Ayroles & Jean-Luc Masbou",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Quelques albums"
+  },
+  {
+    "title": "Cromwell",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Hypérion",
+    "author": "Dan Simmons",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'Odyssée",
+    "author": "Homère",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Quête des Livres-Monde",
+    "author": "Carina Rozenfeld",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Fonds / publications",
+    "author": "Éditions CLC",
+    "genre": "Histoire & spiritualités",
+    "kind": "Éditeur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Le Petit Spirou",
+    "author": "Tome & Janry",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Quelques albums"
+  },
+  {
+    "title": "Hernani",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Chute d’Hypérion",
+    "author": "Dan Simmons",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les hauts de Hurlevent",
+    "author": "Emily Brontë",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Œuvre / corpus Feist",
+    "author": "Raymond E. Feist",
+    "genre": "Fantasy",
+    "kind": "Auteur / corpus",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Fonds / publications",
+    "author": "Éditions Excelsis",
+    "genre": "Histoire & spiritualités",
+    "kind": "Éditeur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Les Femmes en blanc",
+    "author": "Cauvin & Bercovici",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Quelques albums"
+  },
+  {
+    "title": "Lucrèce Borgia",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Endymion",
+    "author": "Dan Simmons",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La part de l'autre",
+    "author": "Éric-Emmanuel Schmitt",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Œuvre / corpus Gemmell",
+    "author": "David Gemmell",
+    "genre": "Fantasy",
+    "kind": "Auteur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Fonds / publications",
+    "author": "Ligue pour la Lecture de la Bible",
+    "genre": "Histoire & spiritualités",
+    "kind": "Éditeur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Benoît Brisefer",
+    "author": "Peyo et collaborateurs",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Un ou deux"
+  },
+  {
+    "title": "Marie Tudor",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Éveil d’Endymion",
+    "author": "Dan Simmons",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le désert des Tartares",
+    "author": "Dino Buzzati",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Œuvre / corpus Goodkind",
+    "author": "Terry Goodkind",
+    "genre": "Fantasy",
+    "kind": "Auteur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Fonds / publications",
+    "author": "Ourania",
+    "genre": "Histoire & spiritualités",
+    "kind": "Éditeur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Achille Talon",
+    "author": "Greg",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Un ou deux"
+  },
+  {
+    "title": "Ruy Blas",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Contact",
+    "author": "Carl Sagan",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les cerfs-volants de Kaboul",
+    "author": "Khaled Hosseini",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Prince de sang",
+    "author": "Raymond E. Feist",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Fonds / publications",
+    "author": "Éditions Béthel",
+    "genre": "Histoire & spiritualités",
+    "kind": "Éditeur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Iznogoud",
+    "author": "René Goscinny & Jean Tabary",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Un ou deux"
+  },
+  {
+    "title": "Les Burgraves",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Sphère",
+    "author": "Michael Crichton",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La mort immortelle",
+    "author": "Ci xin Liu",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Percy Jackson",
+    "author": "Rick Riordan",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Œuvres / témoignages",
+    "author": "David Wilkerson / Nicky Cruz",
+    "genre": "Histoire & spiritualités",
+    "kind": "Auteur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Les Forêts d’Opale",
+    "author": "Arleston & Pellet",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Un ou deux"
+  },
+  {
+    "title": "Odes et Ballades",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Grande Dérive",
+    "author": "Ben Bova",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le quatrième mur",
+    "author": "Sorj Chalandon",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "À la croisée des mondes",
+    "author": "Philip Pullman",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Lu"
+  },
+  {
+    "title": "Fiction biblique / romans historiques chrétiens",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Auteur / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Les Chroniques de la Lune Noire",
+    "author": "François Froideval & Olivier Ledroit",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Un ou deux"
+  },
+  {
+    "title": "Les Orientales",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Orgueil du conquérant",
+    "author": "Timothy Zahn",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La dame aux camélias",
+    "author": "Alexandre Dumas",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Rédemption d’Althalus",
+    "author": "David & Leigh Eddings",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Livres sur couple / famille / sexualité chrétienne",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème / corpus",
+    "status": "Quelques-uns"
+  },
+  {
+    "title": "Les Bidochon",
+    "author": "Binet",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Un ou deux"
+  },
+  {
+    "title": "Les Rayons et les Ombres",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Sang du conquérant",
+    "author": "Timothy Zahn",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La vie secrète des arbres",
+    "author": "Peter Wohlleben",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Préquelles de la Belgariade",
+    "author": "David & Leigh Eddings",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "BD / histoires chrétiennes jeunesse",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème / corpus",
+    "status": "Quelques-uns"
+  },
+  {
+    "title": "Les Profs",
+    "author": "Pica & Erroc",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Un ou deux"
+  },
+  {
+    "title": "Les Contemplations",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Part du conquérant",
+    "author": "Timothy Zahn",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Une Brève histoire du temps",
+    "author": "Stephen Hawking",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Trilogie des Périls / Tamuli",
+    "author": "David Eddings",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Fonds / publications",
+    "author": "La Cause",
+    "genre": "Histoire & spiritualités",
+    "kind": "Thème / corpus",
+    "status": "Quelques-uns"
+  },
+  {
+    "title": "Cédric",
+    "author": "Cauvin & Laudec",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Un ou deux"
+  },
+  {
+    "title": "Le Dernier Jour d’un condamné",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Horde du Contrevent",
+    "author": "Alain Damasio",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Coran",
+    "author": "",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Ballade de Pern",
+    "author": "Anne McCaffrey",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Quelques-uns"
+  },
+  {
+    "title": "Trésors de la neige / Qui donc a frappé ?",
+    "author": "Patricia St John",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Pierre Tombal",
+    "author": "Cauvin & Hardy",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Un ou deux"
+  },
+  {
+    "title": "Napoléon le Petit",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Enfants de Damia",
+    "author": "Anne McCaffrey",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le livre de ma mère",
+    "author": "Albert Cohen",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Saga des Doués / La Tour et la Ruche",
+    "author": "Anne McCaffrey",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Le Secret de la clairière",
+    "author": "Patricia St John",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Agent 212",
+    "author": "Cauvin & Kox",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Un ou deux"
+  },
+  {
+    "title": "Histoire d’un crime",
+    "author": "Victor Hugo",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Œil du dragon",
+    "author": "Anne McCaffrey",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Circé",
+    "author": "Madeline Miller",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Trilogie des Rowan / Damia",
+    "author": "Anne McCaffrey",
+    "genre": "Fantasy",
+    "kind": "Série / cycle",
+    "status": "Quelques-uns"
+  },
+  {
+    "title": "Hamid, le petit Marocain",
+    "author": "Patricia St John",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Yakari",
+    "author": "Job & Derib",
+    "genre": "BD",
+    "kind": "Série / cycle",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Trois Mousquetaires",
+    "author": "Alexandre Dumas",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Dieu empereur de Dune",
+    "author": "Frank Herbert",
+    "genre": "Science-fiction",
+    "kind": "Titre / cycle",
+    "status": "Lu"
+  },
+  {
+    "title": "À la recherche du temps perdu",
+    "author": "Marcel Proust",
+    "genre": "Littérature & récits",
+    "kind": "Série / corpus",
+    "status": "Lu"
+  },
+  {
+    "title": "Ceux-qui-brillent",
+    "author": "David Eddings",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Jardin de l’arc-en-ciel",
+    "author": "Patricia St John",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Vingt ans après",
+    "author": "Alexandre Dumas",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Paix éternelle",
+    "author": "Joe Haldeman",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Histoire du juif errant",
+    "author": "Jean d' Ormesson",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La cité occulte",
+    "author": "David Eddings",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Manteau",
+    "author": "Patricia St John",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Vicomte de Bragelonne",
+    "author": "Alexandre Dumas",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'orgueil des Lyon",
+    "author": "Anne McCaffrey",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Il est grand temps de rallumer les étoiles",
+    "author": "Virginie Grimaldi",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les années noires",
+    "author": "David & Leigh Eddings",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Où commence la rivière ?",
+    "author": "Patricia St John",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Joseph Balsamo",
+    "author": "Alexandre Dumas",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La jeune fille et les clônes",
+    "author": "David Brin",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Romans autobiographiques",
+    "author": "Jack London",
+    "genre": "Littérature & récits",
+    "kind": "Série / corpus",
+    "status": "Lu"
+  },
+  {
+    "title": "Les années d'espoir",
+    "author": "David & Leigh Eddings",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Libre",
+    "author": "Patricia St John",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Collier de la reine",
+    "author": "Alexandre Dumas",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'éperon de Persée",
+    "author": "Julian May",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Fleurs du mal",
+    "author": "Charles Baudelaire",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La matrice fantôme",
+    "author": "Marion Zimmer Bradley",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Mehrit",
+    "author": "Patricia St John",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Comte de Monte-Cristo",
+    "author": "Alexandre Dumas",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le feu sacré",
+    "author": "Bruce Sterling",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Crime de l'Orient-Express",
+    "author": "Agatha Christie",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Fantôme de lumière",
+    "author": "Marion Zimmer Bradley",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Liban, l’amour possible",
+    "author": "Patricia St John",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Guerre des femmes",
+    "author": "Alexandre Dumas",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le maître Harpiste de Pern",
+    "author": "Anne McCaffrey",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Journal d'Anne Frank",
+    "author": "Anne Frank",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le temps des souffrances",
+    "author": "David & Leigh Eddings",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Souffle de vie",
+    "author": "Patricia St John",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Capitaine Paul",
+    "author": "Alexandre Dumas",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La tour et la ruche",
+    "author": "Anne McCaffrey",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Blast",
+    "author": "Manu Larcenet",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les années d'enfance",
+    "author": "David & Leigh Eddings",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Paraboles racontées aux enfants",
+    "author": "Patricia St John",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Meneur de loups",
+    "author": "Alexandre Dumas",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Dinosaure plage",
+    "author": "Keith Laumer",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les enfants de la terre",
+    "author": "Jean M Auel",
+    "genre": "Littérature & récits",
+    "kind": "Série / corpus",
+    "status": "Lu"
+  },
+  {
+    "title": "Le soleil du traître",
+    "author": "Marion Zimmer Bradley & Adrienne Martine Barnes",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Croire… ça s’apprend",
+    "author": "Patricia St John",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Trou de l’enfer",
+    "author": "Alexandre Dumas",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Enfants de la Lune",
+    "author": "Jack Williamson",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La chèvre de monsieur Seguin",
+    "author": "Alphonse Daudet",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Sorcière de lumière",
+    "author": "Marion Zimmer Bradley",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Pedro sauvé de la rue",
+    "author": "Fletch Brown",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre / série",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Île au trésor",
+    "author": "Robert Louis Stevenson",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Un monde bien perdu",
+    "author": "John Aiken",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'art de la guerre",
+    "author": "Sun zi",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le codex de Riva",
+    "author": "David & Leigh Eddings",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Cette nuit-là je choisis Dieu",
+    "author": "Alice Van Berchem",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre / série",
+    "status": "Lu"
+  },
+  {
+    "title": "Robinson Crusoé",
+    "author": "Daniel Defoe",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Réveil de Cthulhu",
+    "author": "Brian Lumley",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "J'irai cracher sur vos tombes",
+    "author": "Boris Vian",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Tombe de lumière",
+    "author": "Marion Zimmer Bradley",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Contrebandier en Chine",
+    "author": "Frère David / Dan Wooding / Sara Bruce",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre / série",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Aventures de Tom Sawyer",
+    "author": "Mark Twain",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Troïka",
+    "author": "Arcadi & Boris Strougatski",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Case de l'oncle Tom",
+    "author": "Harriet Beecher Stowe",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les trois grimoires",
+    "author": "David & Leigh Eddings",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Forces de la lumière",
+    "author": "Frère André",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre / série",
+    "status": "Lu"
+  },
+  {
+    "title": "Croc-Blanc",
+    "author": "Jack London",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Fureur de Cthulhu",
+    "author": "Brian Lumley",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Vol de nuit",
+    "author": "Antoine de Saint-Exupéry",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Dames du Lac & Les Brumes d'Avalon",
+    "author": "Marion Zimmer Bradley",
+    "genre": "Fantasy",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Chrétiens de l’ombre",
+    "author": "Frère André & Al Janssen",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre / série",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Appel de la forêt",
+    "author": "Jack London",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Gadget de l'apocalypse",
+    "author": "Yves Varende",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Dans les forêts de Sibérie",
+    "author": "Sylvain Tesson",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Dieu à l’ombre",
+    "author": "Gérard Peilhon",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre / série",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Dernier des Mohicans",
+    "author": "James Fenimore Cooper",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Abominations de Cthulhu",
+    "author": "Brian Lumley",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Huis clos",
+    "author": "Jean-Paul Sartre",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Bible à la lumière de l’archéologie",
+    "author": "J. A. Thompson",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre / série",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Robinsons suisses",
+    "author": "Johann David Wyss",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Celten Taurogh",
+    "author": "Lieutenant Kijé",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Du contrat social",
+    "author": "Jean-Jacques Rousseau",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Objectif Luc",
+    "author": "LLB",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre / série",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Voyages de Gulliver",
+    "author": "Jonathan Swift",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Planète des dinosaures",
+    "author": "Anne McCaffrey",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Ne le dis à personne",
+    "author": "Harlan Coben",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Explorateurs",
+    "author": "LLB",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre / série",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Prince et le Pauvre",
+    "author": "Mark Twain",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Guerre des machines",
+    "author": "Lieutenant Kijé",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "À la recherche du temps perdu. 1, Du côté de chez Swann",
+    "author": "Marcel Proust",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Explorateur lecteur junior de la Bible",
+    "author": "LLB",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre / série",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Malheurs de Sophie",
+    "author": "Comtesse de Ségur",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Commandos Para-lon",
+    "author": "Colin Kapp",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Premier de cordée",
+    "author": "Roger Frison-Roche",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Tournesol",
+    "author": "LLB",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre / série",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Petites Filles modèles",
+    "author": "Comtesse de Ségur",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Croisade noire du Jedi fou (trilogie de Thrawn)",
+    "author": "Timothy Zahn",
+    "genre": "Science-fiction",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "Gataca",
+    "author": "Franck Thilliez",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le mini Lecteur de la Bible",
+    "author": "LLB",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre / série",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Petit Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Héritier de l’Empire",
+    "author": "Timothy Zahn",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'origine des espèces au moyen de la sélection naturelle, ou La lutte pour l'existence dans la nature",
+    "author": "Charles Darwin",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Contrebandier",
+    "author": "Frère André",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Poil de Carotte",
+    "author": "Jules Renard",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Bataille des Jedi",
+    "author": "Timothy Zahn",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les langages de l'amour",
+    "author": "Gary D Chapman",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Je cherche mes frères",
+    "author": "Frère André",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Vipère au poing",
+    "author": "Hervé Bazin",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Ultime Commandement",
+    "author": "Timothy Zahn",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Da Vinci code",
+    "author": "Dan Brown",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Frère André, agent de Dieu",
+    "author": "Frère André & Dan Wooding",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Alice au pays des merveilles",
+    "author": "Lewis Carroll",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Main de Thrawn",
+    "author": "Timothy Zahn",
+    "genre": "Science-fiction",
+    "kind": "Série / cycle",
+    "status": "Tout / presque tout"
+  },
+  {
+    "title": "La distinction",
+    "author": "Pierre Bourdieu",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Bâtir dans un monde en ruines",
+    "author": "Frère André",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Pinocchio",
+    "author": "Carlo Collodi",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Spectre du passé",
+    "author": "Timothy Zahn",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Guide du routard galactique",
+    "author": "Douglas Adams",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Forces de la lumière",
+    "author": "Frère André & Al Janssen",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Bambi",
+    "author": "Felix Salten",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Vision du futur",
+    "author": "Timothy Zahn",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les hirondelles de Kaboul ; L'attentat ; Les sirènes de Bagdad",
+    "author": "Yasmina Khadra",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Église du silence torturée pour le Christ",
+    "author": "Richard Wurmbrand",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Hobbit",
+    "author": "J. R. R. Tolkien",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Axiomatique",
+    "author": "Greg Egan",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Cité de la joie",
+    "author": "Dominique Lapierre",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Si les murs pouvaient parler",
+    "author": "Richard Wurmbrand",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Contes d’Andersen",
+    "author": "Hans Christian Andersen",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'Esprit d'éternité",
+    "author": "Kevin J. Anderson",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Battle Royale",
+    "author": "Kōshun Takami",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Rue des Juifs",
+    "author": "Richard Wurmbrand",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Contes de Grimm",
+    "author": "Frères Grimm",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Sang du cosmos",
+    "author": "Kevin J. Anderson",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'écume des jours de Boris Vian",
+    "author": "Gérard Roubichou",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Plus que vainqueurs !",
+    "author": "Richard Wurmbrand",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Sherlock Holmes — beaucoup de nouvelles/romans",
+    "author": "Arthur Conan Doyle",
+    "genre": "Classiques",
+    "kind": "Série / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Un essaim d'acier",
+    "author": "Kevin J. Anderson",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Essais...",
+    "author": "Michel de Montaigne",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Fils du pasteur",
+    "author": "Michel Wurmbrand",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Mystère de la chambre jaune",
+    "author": "Gaston Leroux",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Ombres et flammes",
+    "author": "Kevin J. Anderson",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les mains sales",
+    "author": "Jean-Paul Sartre",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Croix et le poignard",
+    "author": "David Wilkerson",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Hercule Poirot — romans",
+    "author": "Agatha Christie",
+    "genre": "Classiques",
+    "kind": "Série / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Soleils éclatés",
+    "author": "Kevin J. Anderson",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Critique de la raison pure",
+    "author": "Immanuel Kant",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Run Baby Run",
+    "author": "Nicky Cruz",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Miss Marple — romans",
+    "author": "Agatha Christie",
+    "genre": "Classiques",
+    "kind": "Série / corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Tempêtes sur l'Horizon",
+    "author": "Kevin J. Anderson",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Discours de la méthode",
+    "author": "René Descartes",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Cachette",
+    "author": "Corrie ten Boom",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Mystères de Paris",
+    "author": "Eugène Sue",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Une forêt d'étoiles",
+    "author": "Kevin J. Anderson",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Petit éloge de la médiocrité",
+    "author": "Guillaume Meurice",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Île terrible / récit de John G. Paton",
+    "author": "André Adoul / John G. Paton",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'Empire caché",
+    "author": "Kevin J. Anderson",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Théâtre de Jean Racine",
+    "author": "Jean Racine",
+    "genre": "Littérature & récits",
+    "kind": "Série / corpus",
+    "status": "Lu"
+  },
+  {
+    "title": "Bruchko",
+    "author": "Bruce Olson",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Naufragés de Velloa",
+    "author": "Romain Benassaya",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'albatros",
+    "author": "Charles Baudelaire",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Autres livres / témoignages",
+    "author": "David Wilkerson",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "L’Étrange Cas du Dr Jekyll et de Mr Hyde",
+    "author": "Robert Louis Stevenson",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Outsphere 4: Ordres et Chaos",
+    "author": "Guy-Roger Duvert",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'Écume des jours ; L'Herbe rouge",
+    "author": "Boris Vian",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Autres livres / témoignages",
+    "author": "Nicky Cruz",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Contes fantastiques",
+    "author": "Edgar Allan Poe",
+    "genre": "Classiques",
+    "kind": "Corpus",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Outsphere 3: Religions",
+    "author": "Guy-Roger Duvert",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "De bons présages (Nouvelle éd.) Terry Pratchett, Neil Gaiman ; traduit de l'américain par Patrick Marcel",
+    "author": "Terry Pratchett",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Témoignages anciens toxicomanes / gangs",
+    "author": "Teen Challenge",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Le Horla",
+    "author": "Guy de Maupassant",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'ère de la supernova",
+    "author": "Cixin Liu",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "J'irai cracher sur vos tombes ; Les Morts ont tous la même peau",
+    "author": "Boris Vian",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Autres livres / témoignages",
+    "author": "Corrie ten Boom",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "La Peau de chagrin",
+    "author": "Honoré de Balzac",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Réveil",
+    "author": "Guy-Roger Duvert",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Je n'aurai pas le temps",
+    "author": "Hubert Reeves",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Récits de chrétiens sous le nazisme",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Ivanhoé",
+    "author": "Walter Scott",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Outsphere",
+    "author": "Guy-Roger Duvert",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Comédie humaine. 1, Les Chouans",
+    "author": "Honoré de Balzac",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Récits de chrétiens derrière le Rideau de fer",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Ben-Hur",
+    "author": "Lew Wallace",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Ilium",
+    "author": "Dan Simmons",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Noces ; suivi de l'Été",
+    "author": "Albert Camus",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Récits de prisonniers / martyrs chrétiens contemporains",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Quo Vadis ?",
+    "author": "Henryk Sienkiewicz",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Olympos",
+    "author": "Dan Simmons",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'homme révolté ; L'Été",
+    "author": "Albert Camus",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Biographie(s)",
+    "author": "Amy Carmichael",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Lu"
+  },
+  {
+    "title": "La Gloire de mon père",
+    "author": "Marcel Pagnol",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Basilica",
+    "author": "Orson Scott Card",
+    "genre": "Science-fiction",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La forêt sombre",
+    "author": "Ci xin Liu",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Biographie(s)",
+    "author": "David Livingstone",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Château de ma mère",
+    "author": "Marcel Pagnol",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Mort blanche",
+    "author": "Frank Herbert",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Biographie(s)",
+    "author": "C. T. Studd",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Temps des secrets",
+    "author": "Marcel Pagnol",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Découvrir un sens à sa vie",
+    "author": "Viktor Emil Frankl",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Biographie(s)",
+    "author": "Sundar Singh",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Lu"
+  },
+  {
+    "title": "La Guerre des boutons",
+    "author": "Louis Pergaud",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'empereur-dieu de Dune (Éd. limitée) Frank Herbert ; traduit de l'anglais (États-Unis) par Michel Demuth",
+    "author": "Frank Herbert",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Biographies / ouvrages",
+    "author": "Hudson Taylor",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Le Grand Meaulnes",
+    "author": "Alain-Fournier",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'envers et l'endroit",
+    "author": "Albert Camus",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Biographies / ouvrages",
+    "author": "George Müller",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Le Petit Chose",
+    "author": "Alphonse Daudet",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'ultime secret",
+    "author": "Bernard Werber",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Biographies / ouvrages",
+    "author": "Gladys Aylward",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Lettres de mon moulin",
+    "author": "Alphonse Daudet",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La perle",
+    "author": "John Steinbeck",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Biographies missionnaires jeunesse",
+    "author": "Les héros de la foi",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Tartarin de Tarascon",
+    "author": "Alphonse Daudet",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le grand guide de l'astronomie",
+    "author": "",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Biographies missionnaires",
+    "author": "Jeunesse en Mission / JEM",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "La Mare au diable",
+    "author": "George Sand",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le jour d'avant",
+    "author": "Sorj Chalandon",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Biographies missionnaires",
+    "author": "CLC",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Boule de Suif",
+    "author": "Guy de Maupassant",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le papillon des étoiles",
+    "author": "Bernard Werber",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Petites biographies missionnaires",
+    "author": "Maison de la Bible",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Pierre et Jean",
+    "author": "Guy de Maupassant",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le père de nos pères",
+    "author": "Bernard Werber",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Histoires vraies de missionnaires pour enfants / ados",
+    "author": "Divers",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "L’Enfant",
+    "author": "Jules Vallès",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le spleen de Paris",
+    "author": "Charles Baudelaire",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Petits livrets / brochures",
+    "author": "Portes Ouvertes",
+    "genre": "Histoire & spiritualités",
+    "kind": "Corpus / thème",
+    "status": "Beaucoup"
+  },
+  {
+    "title": "Le Silence de la mer",
+    "author": "Vercors",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le vol du héron",
+    "author": "Lian Hearn",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Fondements du christianisme",
+    "author": "C. S. Lewis",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Vendredi ou la Vie sauvage",
+    "author": "Michel Tournier",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le voleur de foudre",
+    "author": "Rick Riordan",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Tactique du diable",
+    "author": "C. S. Lewis",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Lion",
+    "author": "Joseph Kessel",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Micromégas",
+    "author": "Voltaire",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Miracles",
+    "author": "C. S. Lewis",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Des souris et des hommes",
+    "author": "John Steinbeck",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "On achève bien les chevaux",
+    "author": "Horace McCoy",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le chrétien à l’aube du XXIe siècle",
+    "author": "John Stott",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Vieil Homme et la Mer",
+    "author": "Ernest Hemingway",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Pilote de guerre",
+    "author": "Antoine de Saint-Exupéry",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Foi évangélique",
+    "author": "John Stott",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Sa Majesté des mouches",
+    "author": "William Golding",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Sinouhé l'Égyptien",
+    "author": "Mika Waltari",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Je bâtirai mon Église",
+    "author": "Alfred Kuen",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Zadig, ou la Destinée",
+    "author": "Voltaire",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Christ revient : Quand ? Comment ? Pourquoi ?",
+    "author": "Alfred Kuen",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Ferme des animaux",
+    "author": "George Orwell",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Alexis Zorba",
+    "author": "Níkos Kazantzákīs",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Révélation des origines",
+    "author": "Henri Blocher",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Discours de la Servitude volontaire",
+    "author": "Étienne de La Boétie",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Mal et la Croix",
+    "author": "Henri Blocher",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Meilleur des mondes",
+    "author": "Aldous Huxley",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Geisha",
+    "author": "Arthur Golden",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Doctrine du péché et de la rédemption",
+    "author": "Henri Blocher",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Attrape-cœurs",
+    "author": "J. D. Salinger",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La trilogie martienne",
+    "author": "Kim Stanley Robinson",
+    "genre": "Littérature & récits",
+    "kind": "Série / corpus",
+    "status": "Lu"
+  },
+  {
+    "title": "La Doctrine du Christ",
+    "author": "Henri Blocher",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Roman de Renart",
+    "author": "Anonyme",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La vallée des rubis",
+    "author": "Joseph Kessel",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Espérance chrétienne",
+    "author": "Henri Blocher",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Tristan et Iseut",
+    "author": "Anonyme",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le livre des morts",
+    "author": "Glenn Cooper",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Si les animaux avaient la parole",
+    "author": "Werner Gitt",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Yvain ou le Chevalier au lion",
+    "author": "Chrétien de Troyes",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le mage du Kremlin",
+    "author": "Giuliano Da Empoli",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Dieu et le cosmos",
+    "author": "Hugh Ross",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Perceval ou le Conte du Graal",
+    "author": "Chrétien de Troyes",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Nous, les dieux",
+    "author": "Bernard Werber",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Paix avec Dieu",
+    "author": "Billy Graham",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Chanson de Roland",
+    "author": "Anonyme",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Nouvelles lettres persanes",
+    "author": "Serge Ginger",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Anges, agents secrets de Dieu",
+    "author": "Billy Graham",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Père Goriot",
+    "author": "Honoré de Balzac",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Un Sac de billes",
+    "author": "Joseph Joffo",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Mort, point final ou deux points ?",
+    "author": "Billy Graham",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Eugénie Grandet",
+    "author": "Honoré de Balzac",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Vent d'Est, vent d'Ouest",
+    "author": "Pearl S. Buck",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Tel que je suis",
+    "author": "Billy Graham",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Rouge et le Noir",
+    "author": "Stendhal",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le meurtre et autres nouvelles",
+    "author": "John Steinbeck",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Christ ressuscité",
+    "author": "Billy Graham",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Chartreuse de Parme",
+    "author": "Stendhal",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'étrange contrée",
+    "author": "Ernest Hemingway",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Mort dans la cité",
+    "author": "Francis Schaeffer",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Madame Bovary",
+    "author": "Gustave Flaubert",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Morphine",
+    "author": "Mikhaïl Boulgakov",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Sectes en France",
+    "author": "Gérard Dagon",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Bel-Ami",
+    "author": "Guy de Maupassant",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Journal d'un homme de trop",
+    "author": "Ivan Tourgueniev",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Parlons sectes",
+    "author": "Gérard Dagon",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Une vie",
+    "author": "Guy de Maupassant",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Diable",
+    "author": "Léon Tolstoï",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Sectes à visage découvert",
+    "author": "Gérard Dagon",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Étranger",
+    "author": "Albert Camus",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Cheval / Albert",
+    "author": "Léon Tolstoï",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Séduction des sectes",
+    "author": "William Hénon & Paul Wells",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Peste",
+    "author": "Albert Camus",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Menteur",
+    "author": "Henry James",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Comment reconnaître les sectes ?",
+    "author": "Robert Schroeder",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Chute",
+    "author": "Albert Camus",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le réveillon du jeune tsar et autres contes",
+    "author": "Léon Tolstoï",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Jésus-Christ ou les gourous",
+    "author": "John Weldon & Clifford Wilson",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Nausée",
+    "author": "Jean-Paul Sartre",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La fin de la jalousie et autres nouvelles",
+    "author": "Marcel Proust",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Histoire des croyances et des idées religieuses, II : De Gautama Bouddha au triomphe du christianisme",
+    "author": "Mircea Eliade",
+    "genre": "Histoire & spiritualités",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Condition humaine",
+    "author": "André Malraux",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Steppe",
+    "author": "Anton Tchekhov",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Nœud de vipères",
+    "author": "François Mauriac",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Centre du temps",
+    "author": "Carles Duarte",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Cid",
+    "author": "Corneille",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Œuvre au noir",
+    "author": "Marguerite Yourcenar",
+    "genre": "Littérature & récits",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Horace",
+    "author": "Corneille",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Phèdre",
+    "author": "Racine",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Andromaque",
+    "author": "Racine",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Tartuffe",
+    "author": "Molière",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Misanthrope",
+    "author": "Molière",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Avare",
+    "author": "Molière",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Malade imaginaire",
+    "author": "Molière",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Cyrano de Bergerac",
+    "author": "Edmond Rostand",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Antigone",
+    "author": "Jean Anouilh",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Cantatrice chauve",
+    "author": "Eugène Ionesco",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Rhinocéros",
+    "author": "Eugène Ionesco",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Illusions perdues",
+    "author": "Honoré de Balzac",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Crime et Châtiment",
+    "author": "Fiodor Dostoïevski",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Frères Karamazov",
+    "author": "Fiodor Dostoïevski",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Idiot",
+    "author": "Fiodor Dostoïevski",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Guerre et Paix",
+    "author": "Léon Tolstoï",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Anna Karénine",
+    "author": "Léon Tolstoï",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Mort d’Ivan Ilitch",
+    "author": "Léon Tolstoï",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Métamorphose",
+    "author": "Franz Kafka",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Loup des steppes",
+    "author": "Hermann Hesse",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Moby Dick",
+    "author": "Herman Melville",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Les Raisins de la colère",
+    "author": "John Steinbeck",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Pour qui sonne le glas",
+    "author": "Ernest Hemingway",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L’Adieu aux armes",
+    "author": "Ernest Hemingway",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Soleil se lève aussi",
+    "author": "Ernest Hemingway",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Le Don",
+    "author": "Vladimir Nabokov",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Ne tirez pas sur l’oiseau moqueur",
+    "author": "Harper Lee",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Lettres philosophiques",
+    "author": "Voltaire",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "De la brièveté de la vie",
+    "author": "Sénèque",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "De la vie heureuse ; De la tranquillité de l'âme",
+    "author": "Sénèque",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Apologie de Socrate ; Criton ; Euthyphron",
+    "author": "Platon",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "L'Utopie",
+    "author": "Thomas More",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Discours sur l'origine et les fondements de l'inégalité parmi les hommes",
+    "author": "Jean-Jacques Rousseau",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Traité sur la tolérance à l'occasion de la mort de Jean Calas",
+    "author": "Voltaire",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "Pensées",
+    "author": "Blaise Pascal",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  },
+  {
+    "title": "La Guerre des Gaules",
+    "author": "Jules César",
+    "genre": "Classiques",
+    "kind": "Titre",
+    "status": "Lu"
+  }
+]

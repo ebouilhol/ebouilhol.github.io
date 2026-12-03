@@ -1,0 +1,127 @@
+{
+  "source": "Anses, Table Ciqual 2025, version 1.0",
+  "doi": "https://doi.org/10.57745/RDMHWY",
+  "units": "g/100 g de partie comestible crue",
+  "fruits": {
+    "fraise": {
+      "code": 13014,
+      "sourceName": "Fraise, crue",
+      "water": 90.3,
+      "sugar": 5.6
+    },
+    "abricot": {
+      "code": 13000,
+      "sourceName": "Abricot, dénoyauté, cru",
+      "water": 87.1,
+      "sugar": 6.7
+    },
+    "cassis": {
+      "code": 13007,
+      "sourceName": "Cassis, cru",
+      "water": 80.9,
+      "sugar": 9.68
+    },
+    "coing": {
+      "code": 13010,
+      "sourceName": "Coing, cru",
+      "water": 83.8,
+      "sugar": 6.3
+    },
+    "groseille": {
+      "code": 13019,
+      "sourceName": "Groseille, crue",
+      "water": 82.1,
+      "sugar": 6.63
+    },
+    "framboise": {
+      "code": 13015,
+      "sourceName": "Framboise, crue",
+      "water": 86.8,
+      "sugar": 5.4
+    },
+    "myrtille": {
+      "code": 13028,
+      "sourceName": "Myrtille, crue",
+      "water": 84.2,
+      "sugar": 9.96
+    },
+    "rhubarbe": {
+      "code": 13047,
+      "sourceName": "Rhubarbe, tige, crue",
+      "water": 93.6,
+      "sugar": 1.1
+    },
+    "ananas": {
+      "code": 13002,
+      "sourceName": "Ananas, chair sans peau, cru",
+      "water": 85.5,
+      "sugar": 10.5
+    },
+    "mangue": {
+      "code": 13025,
+      "sourceName": "Mangue, chair sans peau, sans noyau, crue",
+      "water": 81.1,
+      "sugar": 12.9
+    },
+    "pomme": {
+      "code": 13039,
+      "sourceName": "Pomme, chair et peau, crue",
+      "water": 85.4,
+      "sugar": 10.6
+    },
+    "poire": {
+      "code": 13037,
+      "sourceName": "Poire, chair et peau, crue",
+      "water": 83.5,
+      "sugar": 9.75
+    },
+    "prune": {
+      "code": 13100,
+      "sourceName": "Prune, sans noyau, crue",
+      "water": 87.2,
+      "sugar": 9.92
+    },
+    "mirabelle": {
+      "code": 13027,
+      "sourceName": "Prune mirabelle, sans noyau, crue",
+      "water": 78.1,
+      "sugar": 13.3
+    },
+    "cerise": {
+      "code": 13008,
+      "sourceName": "Ceriser, chair et peau, sans noyau, crue",
+      "water": 85.7,
+      "sugar": 10.0
+    },
+    "orange": {
+      "code": 13034,
+      "sourceName": "Orange, chair sans peau, sans pépins, crue",
+      "water": 87.3,
+      "sugar": 7.6
+    },
+    "citron": {
+      "code": 13009,
+      "sourceName": "Citron, chair sans peau, sans pépins, cru",
+      "water": 91.3,
+      "sugar": 0.8
+    },
+    "peche": {
+      "code": 13043,
+      "sourceName": "Pêche, chair et peau, sans noyau, crue",
+      "water": 88.9,
+      "sugar": 6.83
+    },
+    "figue": {
+      "code": 13012,
+      "sourceName": "Figue, crue",
+      "water": 80.2,
+      "sugar": 12.2
+    },
+    "passion": {
+      "code": 13016,
+      "sourceName": "Fruit de la passion ou maracudja, chair sans peau, avec pépins, cru",
+      "water": 73.6,
+      "sugar": 8.5
+    }
+  }
+}
