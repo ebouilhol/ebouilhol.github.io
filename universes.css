@@ -173,3 +173,42 @@
     display: none;
   }
 }
+
+.portfolio-header__identity {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.portfolio-header__languages {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  color: inherit;
+  font-size: .8125rem;
+  font-weight: 600;
+}
+.portfolio-header__languages > :is(a, span) {
+  display: grid;
+  min-width: 39px;
+  min-height: 36px;
+  place-items: center;
+  color: inherit;
+}
+.portfolio-header__languages [aria-current] {
+  border-bottom: 2px solid var(--header-active);
+}
+.portfolio-header__languages a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+@media (max-width: 620px) {
+  .portfolio-header__identity {
+    justify-content: space-between;
+  }
+  .portfolio-header__identity .portfolio-header__name {
+    align-self: center;
+  }
+  .portfolio-header__languages > :is(a, span) {
+    min-height: 30px;
+  }
+}

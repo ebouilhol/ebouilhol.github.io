@@ -6,6 +6,8 @@
   <meta name="theme-color" content="#f6f2e8">
   <meta name="robots" content="noindex,nofollow">
   <meta name="description" content="Photographies, nuages, confitures, lectures et expériences personnelles d’Emmanuel Bouilhol.">
+  <link rel="alternate" hreflang="fr" href="https://ebouilhol.github.io/ailleurs.html">
+  <link rel="alternate" hreflang="en" href="https://ebouilhol.github.io/en/ailleurs.html">
   <title>Carnets personnels — Emmanuel Bouilhol</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css?v=12">
@@ -13,7 +15,8 @@
   <link rel="stylesheet" href="nuages.css?v=23">
   <link rel="stylesheet" href="jam.css?v=12">
   <link rel="stylesheet" href="landing-personal.css?v=23">
-  <link rel="stylesheet" href="universes.css?v=12">
+  <link rel="stylesheet" href="universes.css?v=24">
+  <script type="module" src="language.js?v=12"></script>
   <script type="module" src="labs.js?v=20"></script>
   <script type="module" src="nuages.js?v=22"></script>
   <script type="module" src="jam.js?v=12"></script>
@@ -23,7 +26,13 @@
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="portfolio-header">
   <div class="portfolio-header__mast">
-    <a class="portfolio-header__name" href="#contenu">Emmanuel <strong>Bouilhol</strong></a>
+    <div class="portfolio-header__identity">
+      <a class="portfolio-header__name" href="#contenu">Emmanuel <strong>Bouilhol</strong></a>
+      <nav class="portfolio-header__languages" aria-label="Langue du site">
+        <span lang="fr" aria-current="true">FR</span>
+        <a lang="en" hreflang="en" href="en/ailleurs.html" data-language-switch aria-label="Read in English">EN</a>
+      </nav>
+    </div>
     <nav class="portfolio-header__spaces" aria-label="Espaces du site">
       <a href="./">Professionnel</a>
       <a href="ailleurs.html" aria-current="page">Personnel</a>
